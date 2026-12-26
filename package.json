@@ -10,7 +10,7 @@
     "eslint": "^4.3.0",
     "express": "*",
     "body-parser": "*",
-    "mongodb": "^2.2.33",
+    "mongodb": "^7.10.1",
     "mongoose": "^5.7.5",
     "socket.io": "*"
   },
